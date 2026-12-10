@@ -1,0 +1,137 @@
+        header {
+            padding: 0px;
+            margin-bottom: 0px;
+            font-family: 'Chewy', system-ui;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 40px;
+            text-align: center;
+            margin-top: -110px;
+            margin-bottom: -50px;
+            margin-left: -55px;
+            margin-right: -55px;
+        }
+        
+        header h1 {
+            color: white;
+            background-color: #58111A;
+            padding: 15px;
+        }
+
+        .nav {
+            display: grid;
+            grid-template-columns: repeat(1, 5fr);
+            grid-column: span 1;
+            text-align: center;
+            margin-bottom: -25px;
+            color: #45B1E8;
+        }
+
+        .nav a {
+            transition: transform 0.25s ease;
+            padding: 7px;
+            font-size: 15px;
+            color: #45B1E8;
+            background-color: #58111A;
+            text-decoration: none;
+            margin-right: 10px;
+            margin-left: 10px;
+            border: 2px solid #FF7F50;
+            border-radius: 5px;
+        }
+        .nav a:hover {
+            transform: scale(1.25);
+            color: #45B1E8;
+            background-color: #FF7F50;
+            transition: transform 0.25s ease;
+        }
+
+
+body {
+    max-width: 100%;
+    height:auto;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color:rgb(0, 0, 0);
+    margin: 20px;
+    padding: 15px;
+    font-size: 20px;
+    color:#45B1E8;
+    margin: 40px;
+}
+
+ .hero-text {
+            color:#FF7F50;
+            background-color: #58111A;
+            padding: min(30px, 5%);
+        }
+
+         .hero h2 {
+            color: #FF7F50;
+            font-size: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        .hero {
+            padding: 20px;
+            margin-bottom: 30px;
+            background-color: #58111A;
+            color: #45B1E8;
+            margin-top: -15px;
+            margin-left: -15px;
+            margin-right: -15px;
+        }
+        .hero p {
+            color:#45B1E8;
+        }
+
+        .hero a {
+            padding: 10px 20px;
+        }
+
+
+    main {
+        max-width: 100%;
+        height: auto;
+        background-color: #45B1E8;
+        padding: 15px;
+        border-radius: 5px;
+        margin: 40px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+
+
+
+         @media (min-width: 1024px) {
+            .content-block-1 {
+                flex-direction: column;
+            }
+            .content-blocks-2 {
+                grid-template-rows: 1fr;
+            }
+        }
+        @media (min-width: 768px) {
+            .content-block-1 {
+                flex-direction: column;
+            }
+            .content-blocks-2 {
+                grid-template-rows: 2fr;
+            }
+        }
+            
+                
+            @media (min-width: 320px) {
+            .content-block-1 {
+                flex-direction: column;
+            }
+            .content-blocks-2 {
+                grid-template-rows: 3fr;
+            }
+        }
